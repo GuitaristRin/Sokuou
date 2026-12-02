@@ -12,14 +12,14 @@ Sokuou 是一个**进度驱动的空间状态解析器**：零依赖、纯 Rust�
 
 ## 接入
 
-在应用的 `Cargo.toml` 中添加 git 依赖：
+在应用的 `Cargo.toml` 中声明 registry 依赖（1.0.0 起已上架 crates.io）：
 
 ```toml
 [dependencies]
-sokuou = { git = "https://github.com/GuitaristRin/Sokuou" }
+sokuou = "1.0"
 ```
 
-需要固定版本时，以 `rev` 指定已验证的提交，并查阅该提交对应的文档。
+跟进未发布改动时可用 git 依赖，并以 `rev` 指定已验证的提交，查阅该提交对应的文档。
 也可使用本地 path 依赖或 submodule；宿主负责自己的帧循环与集成方式。
 
 ## 原语
